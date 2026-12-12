@@ -1,0 +1,12 @@
+streamlit
+langchain
+langgraph
+langchain-google-genai
+google-genai
+pymupdf
+python-docx
+pydantic>=2
+pandas
+plotly
+python-dotenv
+reportlab

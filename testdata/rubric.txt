@@ -1,0 +1,19 @@
+Role: Junior Machine Learning & Backend Engineer
+Location: Bengaluru, India (Hybrid)
+
+About the Role:
+We are looking for a Junior Machine Learning & Backend Engineer to build, deploy, and monitor production inference pipelines and REST APIs.
+
+Core Requirements & Evaluation Criteria:
+1. Python & Backend API Development (Weight: 35%) - Mandatory
+   Must have hands-on experience building production REST APIs in Python using FastAPI or Flask, with SQL/NoSQL database integration.
+2. Machine Learning & Deep Learning Modeling (Weight: 30%) - Mandatory
+   Demonstrated experience training, evaluating, and debugging ML/DL models (PyTorch, TensorFlow, or Scikit-learn) on real datasets, including handling class imbalance and data leakage.
+3. Containerization & Cloud Deployment (Weight: 20%)
+   Experience packaging services with Docker and deploying on AWS, GCP, or Azure.
+4. LLM & RAG Integration (Weight: 15%)
+   Experience building structured LLM workflows using LangChain, LlamaIndex, or direct API tool-calling.
+
+Disqualifiers / Hard Constraints:
+- Candidates must have completed or be in the final year of a B.Tech/B.E. in Computer Science, AI/ML, or a related quantitative discipline.
+- Must be available to work hybrid in Bengaluru (3 days/week onsite).
